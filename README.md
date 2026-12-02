@@ -18,15 +18,6 @@ I'm a **.NET Full Stack Developer** who builds backend APIs, web applications, a
 
 ---
 
-## 🧠 Current Work
-
-**YOUR_PROJECT_NAME**: YOUR_ONE_LINE_DESCRIPTION
-- **What it does:** YOUR_AI_FEATURE (e.g., summarizes documents, answers questions over internal content, classifies incoming requests)
-- **AI integration:** YOUR_AI_TOOLS (e.g., OpenAI API, Azure OpenAI, embeddings with a vector database)
-- **Stack:** .NET Core Web API • YOUR_FRONTEND • YOUR_DATABASE • YOUR_CLOUD_SERVICES
-- **Outcome:** YOUR_OUTCOME (optional; include only if you can state it accurately)
-
----
 
 ## 🛠️ Projects
 
